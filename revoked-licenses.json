@@ -1,0 +1,5 @@
+{
+  "kid": "payna-1",
+  "payload": "{\"v\":1,\"issued_at\":1797077660,\"revoked\":[]}",
+  "sig": "qjMUXcIml2C6yMfu-J7FdrehrlhXwRDAg5-JUkzBzuBV3PjpVmVNjmyrhANbB_rhxy_A29aIHMzh6pHwlBUwAw"
+}
