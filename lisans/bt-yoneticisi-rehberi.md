@@ -54,7 +54,7 @@ reg add "HKLM\Software\Policies\Payna\MeetingNote" /v LicenseKey /t REG_SZ /d "<
 ## 3. Koltuklar
 
 - Her bilgisayar bir koltuk harcar. Aynı bilgisayardaki farklı Windows kullanıcıları tek koltuk sayılır.
-- **Pay:** koltuk sayısının %10'u kadar ek yer vardır (en az 1). Örneğin 25 koltukta 28 bilgisayar etkinleşebilir. Pay da dolunca yeni bilgisayar "koltuklar dolu" uyarısı alır.
+- **Koltuk sayısı:** satın aldığınız koltuk sayısı kadar bilgisayarda kullanın. Daha fazlası gerekiyorsa Payna'ya başvurun. Yer kalmadığında yeni bilgisayar "koltuklar dolu" uyarısı alır.
 - 30 gün lisans sunucusuna hiç ulaşmayan bilgisayarın koltuğu kendiliğinden boşalır.
 - **Bilgisayar değişimi:**
   - Kullanıcı Lisans sekmesinde "Lisansı bırak" diyebilir. Bilgisayar hemen ücretsiz sürüme döner, ama koltuk en çok 30 gün daha dolu kalır.

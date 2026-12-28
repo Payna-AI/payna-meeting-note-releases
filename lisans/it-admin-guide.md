@@ -54,7 +54,7 @@ reg add "HKLM\Software\Policies\Payna\MeetingNote" /v LicenseKey /t REG_SZ /d "<
 ## 3. Seats
 
 - Each computer takes one seat. Different Windows users on the same computer count as one seat.
-- **Allowance:** there is extra room of 10% of the seats (at least 1). With 25 seats, for example, 28 computers can activate. Once the allowance is also full, a new computer gets "all seats are taken".
+- **Number of seats:** use the app on as many computers as the seats you bought. If you need more, contact Payna. When there is no room left, a new computer gets "all seats are taken".
 - A computer that does not reach the licence server for 30 days frees its seat by itself.
 - **Replacing a computer:**
   - The user can choose "Release the licence" in the Licence tab. The computer returns to the free edition at once, but the seat stays taken for up to 30 more days.
